@@ -14,6 +14,18 @@ const Projects = () => {
   const carouselRef = useRef<HTMLDivElement>(null);
 
   const projects = [
+      {
+      title: "Caregiver Agent",
+      description:
+        "An AI-powered delegation platform that lets caregivers securely act on behalf of elderly or disabled care recipients — paying bills and booking medical appointments using Auth0 Token Vault, Fine-Grained Authorization (FGA), and CIBA step-up approval. Zero raw credentials stored.",
+      tags: [
+        "Next.js", "TypeScript", "Auth0", "Token Vault", "Auth0 FGA", "CIBA", "PostgreSQL", "Neon", "Google Calendar API", "Tailwind CSS", "Vercel", "AI Agent", "Delegated Access", "Fullstack",
+      ],
+      github: "https://github.com/kiranvasala24/Caregiver-agent",
+      demo: "https://caregiver-agent.vercel.app/",
+      image: "/caregiver-agent.png",
+      placeholder: "CA",
+    },
     {
       title: "3D Word Cloud",
       description:
