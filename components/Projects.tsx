@@ -22,7 +22,7 @@ const Projects = () => {
         "React", "TypeScript", "ThreeJS", "React-Three-Fiber", "Data-visualization", "NLP", "TF-IDF", "FastAPI", "Python", "BeautifulSoup", "Scikit-learn", "Interactive-UI", "Fullstack", "GPU-Rendering"
       ],
       github: "https://github.com/kiranvasala24/3D-Word-Cloud-Kirankumar",
-      demo: "https://3d-wordcloud.netlify.app/",
+      demo: "https://3d-word-cloud-kirankumar.vercel.app/",
       image: "/3dword.png",
       placeholder: "3D"
     },
@@ -31,8 +31,8 @@ const Projects = () => {
       description:
         "DataViz Pro is a privacy-first, browser-based data visualization tool that transforms Excel and CSV files into interactive, AI-powered dashboards with built-in data quality checks and multi-stakeholder views—no backend required",
       tags: ["React", "Typescript", "Data-visualization", "Dashboard", "Ai-insights", "Excel-parser", "Csv-processing", "Interactive-charts", "Business-intelligence", "Data-analytics", "Automated-dashboard", "netlify"],
-      github: "https://datavizproo.netlify.app/",
-      demo: "https://datavizproo.netlify.app/",
+      github: "https://github.com/kiranvasala24/DataVizPro",
+      demo: "https://data-viz-pro-three.vercel.app/",
       image: "/MainPage.png",
       placeholder: "E",
     },
@@ -41,8 +41,8 @@ const Projects = () => {
       description:
         "AI Productivity Hub is a collection of AI-powered tools built with React and TypeScript that streamline workflows, automate tasks, and enhance productivity.",
       tags: ["React", "TypeScript", "Vite", "Tailwind CSS", "shadcn-ui", "AI Tools", "Productivity", "Automation", "Frontend", "Web App", "OpenAI", "Full-Stack", "Developer Tools"],
-      github: "https://aitoolskv.netlify.app/",
-      demo: "https://aitoolskv.netlify.app/",
+      github: "https://github.com/kiranvasala24/AI-Coding-Agent",
+      demo: "https://ai-coding-agent-gamma.vercel.app/",
       image: "/aitools.png",
       placeholder: "E",
     },
