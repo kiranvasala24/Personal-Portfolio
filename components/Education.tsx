@@ -23,7 +23,7 @@ const Education = () => {
       degree: "Bachelor of Engineering, Information Technology",
       institution: "University of Mumbai",
       location: "Mumbai, India",
-      period: "Graduated Aug 2022",
+      period: "Aug 2018 - Jun 2022",
       gpa: "",
       details: [
         "Built strong foundation in computer science fundamentals",

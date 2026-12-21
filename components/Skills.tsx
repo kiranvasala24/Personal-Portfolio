@@ -8,20 +8,28 @@ const Skills = () => {
 
   const skillCategories = [
     {
-      title: "Programming Languages",
-      skills: ["Java (Core, J2EE)", "Python", "C++", "PHP", "JavaScript", "SQL"],
+      title: "Languages",
+      skills: ["Java", "Python", "TypeScript", "JavaScript", "SQL"],
     },
     {
-      title: "Frameworks & Libraries",
-      skills: ["Spring", "Hibernate", "JUnit", "React", "Angular", "Tailwind CSS", "Flask"],
+      title: "Frontend",
+      skills: ["React", "Next.js", "Angular", "Redux", "Tailwind CSS", "Storybook"],
     },
     {
-      title: "Web Technologies & Databases",
-      skills: ["RESTful APIs", "JSON", "XML", "PostgreSQL", "Sybase", "DB2", "Firebase"],
+      title: "Backend",
+      skills: ["Spring Boot", "Node.js", "FastAPI", "Django", "REST APIs", "GraphQL", "Microservices", "OAuth 2.0", "JPA/Hibernate"],
     },
     {
-      title: "Tools & DevOps",
-      skills: ["Git", "Jenkins", "GitHub Actions", "Docker", "Jira", "Apache Tomcat", "JProfiler"],
+      title: "AI",
+      skills: ["RAG", "LangChain", "Google ADK", "Vector Embeddings", "OpenAI GPT", "AI Evaluation Tools"],
+    },
+    {
+      title: "Data & Cloud",
+      skills: ["PostgreSQL", "MySQL", "MongoDB", "Supabase", "Kafka", "AWS"],
+    },
+    {
+      title: "DevOps & Testing",
+      skills: ["Docker", "Kubernetes", "Jenkins", "GitHub Actions", "CI/CD", "Cypress", "JUnit", "Git", "Linux"],
     },
   ];
 

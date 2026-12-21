@@ -17,7 +17,7 @@ const Projects = () => {
       {
       title: "Caregiver Agent",
       description:
-        "An AI-powered delegation platform that lets caregivers securely act on behalf of elderly or disabled care recipients — paying bills and booking medical appointments using Auth0 Token Vault, Fine-Grained Authorization (FGA), and CIBA step-up approval. Zero raw credentials stored.",
+        "Winner at the Auth0 Hackathon (2,880+ participants). An AI-powered delegation platform that lets caregivers securely act on behalf of elderly or disabled care recipients — paying bills and booking medical appointments using Auth0 Token Vault, Fine-Grained Authorization (FGA), and CIBA step-up approval. Zero raw credentials stored.",
       tags: [
         "Next.js", "TypeScript", "Auth0", "Token Vault", "Auth0 FGA", "CIBA", "PostgreSQL", "Neon", "Google Calendar API", "Tailwind CSS", "Vercel", "AI Agent", "Delegated Access", "Fullstack",
       ],
@@ -57,56 +57,6 @@ const Projects = () => {
       demo: "https://ai-coding-agent-gamma.vercel.app/",
       image: "/aitools.png",
       placeholder: "E",
-    },
-    {
-      title: "E-Toll Management System",
-      description:
-        "Python-based toll automation that pairs OCR plate detection with real-time validation to reduce manual intervention and boost accuracy by 90%.",
-      tags: ["Python", "OCR", "Automation", "PostgreSQL", "System Design"],
-      github: "https://github.com/kiranvasala24/E-Toll-Management-System",
-      demo: "#",
-      image: "/e-toll.png",
-      placeholder: "E",
-    },
-    {
-      title: "Landing Page for Kia Motors",
-      description:
-        "High-converting automotive landing page focused on motion, premium UI polish, and responsive layouts optimised for dealership campaigns.",
-      tags: ["TypeScript", "Next.js", "GSAP", "Design Systems"],
-      github: "https://github.com/kiranvasala24/business-profile",
-      demo: "#",
-      image: "/KIA.png",
-      placeholder: "K",
-    },
-    {
-      title: "Wayfair Experience Redesign",
-      description:
-        "A modern Wayfair-inspired shopping page with micro-interactions, product cards, and a frictionless login funnel tailored for furniture retail.",
-      tags: ["JavaScript", "UI/UX", "Animations", "Responsive"],
-      github: "https://github.com/kiranvasala24/Wayfair-Website",
-      demo: "#",
-      image: "/wayfair.png",
-      placeholder: "W",
-    },
-    {
-      title: "Car-Website",
-      description:
-        "Hero-led landing page for an automobile brand, blending bold typography, scroll-triggered reveals, and lightweight JS enhancements.",
-      tags: ["HTML", "CSS", "Vanilla JS", "Motion"],
-      github: "https://github.com/kiranvasala24/Car-Website",
-      demo: "#",
-      image: "/car.png",
-      placeholder: "A",
-    },
-    {
-      title: "Tried-to-Replicate-Spotify",
-      description:
-        "A responsive business profile template with reusable card components, theming support, and section-level scroll animations.",
-      tags: ["TypeScript", "React", "Tailwind CSS", "Framer Motion"],
-      github: "https://github.com/kiranvasala24/Tried-to-Replicate-Spotify",
-      demo: "#",
-      image: "/replica.png",
-      placeholder: "B",
     },
   ];
 

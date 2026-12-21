@@ -28,22 +28,22 @@ const About = () => {
           <p className={`transition-all duration-700 ${
             isVisible ? 'opacity-100 translate-x-0' : 'opacity-0 -translate-x-10'
           }`} style={{ transitionDelay: '0.1s' }}>
-            I’m a Full Stack Software Engineer who enjoys building things that feel fast, clean and genuinely helpful. I lean on React, Python and modern frameworks, and I’m comfortable taking an idea from a rough sketch to something people can actually use.
+            I’m a Full Stack Software Engineer with 3+ years building web apps and APIs in TypeScript, React, Java (Spring Boot) and Python, including Gen AI features.
           </p>
           <p className={`transition-all duration-700 ${
             isVisible ? 'opacity-100 translate-x-0' : 'opacity-0 -translate-x-10'
           }`} style={{ transitionDelay: '0.2s' }}>
-            Master’s in Computer Science at <span className="text-foreground font-semibold hover:text-primary transition-colors cursor-default">Pace University</span> (GPA 3.74) while building projects that focus on reliability, smooth UX and solid engineering under the hood.
+            I completed my M.S. in Computer Science at <span className="text-foreground font-semibold hover:text-primary transition-colors cursor-default">Pace University</span> in May 2025 (GPA 3.74).
           </p>
           <p className={`transition-all duration-700 ${
             isVisible ? 'opacity-100 translate-x-0' : 'opacity-0 -translate-x-10'
           }`} style={{ transitionDelay: '0.3s' }}>
-            I’ve contributed to both early-stage startups and established teams, shipping full-stack features, designing accessible UI components and keeping products stable. My toolkit includes React, JavaScript, Python, Flask, Firebase, PostgreSQL and whatever else helps create scalable, user-focused experiences.
+            I currently work at FilmyAI and the Disaster Accountability Project, shipping REST and GraphQL APIs, React components and automated tests. My toolkit includes TypeScript, React, Next.js, Spring Boot, PostgreSQL, Docker and AWS.
           </p>
           <p className={`transition-all duration-700 ${
             isVisible ? 'opacity-100 translate-x-0' : 'opacity-0 -translate-x-10'
           }`} style={{ transitionDelay: '0.4s' }}>
-            Lately, I’ve been diving into AI agents and learning how to build and deploy them in real-world scenarios using tools like n8n and similar automation ecosystems. If you’re looking for someone who can jump in, understand the problem and build the thing that actually solves it, that’s what I do.
+            I also build with AI: a RAG chatbot using LangChain and OpenAI, and Caregiver Agent, a secure AI agent that was a winner at the Auth0 Hackathon (2,880+ participants).
           </p>
         </div>
       </div>

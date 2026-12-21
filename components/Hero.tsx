@@ -10,11 +10,8 @@ const Hero = () => {
   const [isDeleting, setIsDeleting] = useState(false);
 
   const titles = [
-    "Front-End Developer",
     "Full-Stack Developer",
-    "Software Engineer",
-    "UI / UX Designer",
-    "QA Tester"
+    "Software Engineer"
   ];
 
   const typingSpeed = 100;
@@ -97,8 +94,8 @@ const Hero = () => {
               </div>
 
               <p className="text-base md:text-lg text-muted-foreground max-w-2xl lg:mx-0 mx-auto leading-relaxed animate-fade-in-up" style={{ animationDelay: '0.8s', opacity: 0, animationFillMode: 'forwards' }}>
-                Building scalable, user-focused applications with React, Python, and modern frameworks.
-                Master&apos;s student at Pace University specializing in full-stack development and system design.
+                Building web apps and APIs with TypeScript, React, Java (Spring Boot) and Python.
+                M.S. in Computer Science from Pace University. Winner at the Auth0 Hackathon.
               </p>
 
               <div className="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start pt-4 animate-fade-in-up" style={{ animationDelay: '1s', opacity: 0, animationFillMode: 'forwards' }}>
@@ -124,14 +121,14 @@ const Hero = () => {
                   className="hover:bg-secondary transition-all hover:scale-105 active:scale-95 hover:border-primary/50"
                   onClick={async () => {
                     try {
-                      const response = await fetch("/Kirankumar Vasala_FullStackDeveloper_Updated.pdf");
+                      const response = await fetch("/Kirankumar_Vasala_Resume.pdf");
                       if (!response.ok) throw new Error("File not found");
 
                       const blob = await response.blob();
                       const url = window.URL.createObjectURL(blob);
                       const link = document.createElement("a");
                       link.href = url;
-                      link.download = "Kirankumar Vasala_FullStackDeveloper_Updated.pdf";
+                      link.download = "Kirankumar_Vasala_Resume.pdf";
                       document.body.appendChild(link);
                       link.click();
                       window.URL.revokeObjectURL(url);
